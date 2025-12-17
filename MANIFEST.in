@@ -8,6 +8,11 @@ recursive-include examples *.py
 recursive-include tests *.py
 exclude .gitignore
 exclude .python-version
+exclude example.py
+exclude main.py
+exclude aux_utils.py
+exclude schemas.py
+exclude wyld_api_client.py
 prune .git
 prune .venv
 prune __pycache__
