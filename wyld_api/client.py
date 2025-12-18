@@ -198,8 +198,11 @@ class WyldAPIClient:
         response.raise_for_status()  # Raise exception for bad status codes
         raw_data = response.json()
         
-        # If no schema provided, return raw data
+        # If no schema provided, return the records list (or raw data if no 'records' key)
         if payload_schema is None:
+            # Extract records list if present, otherwise return raw data
+            if isinstance(raw_data, dict) and 'records' in raw_data:
+                return raw_data['records']
             return raw_data
         
         # If schema provided but validation disabled, return raw data

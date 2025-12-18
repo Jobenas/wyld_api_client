@@ -10,3 +10,4 @@ wheels/
 .venv
 example.py
 aux_utils.py
+test_debug.py

@@ -57,13 +57,22 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/wyld-api"
-Documentation = "https://github.com/yourusername/wyld-api#readme"
-Repository = "https://github.com/yourusername/wyld-api"
-"Bug Tracker" = "https://github.com/yourusername/wyld-api/issues"
+Homepage = "https://github.com/Jobenas/wyld_api_client"
+Documentation = "https://github.com/Jobenas/wyld_api_client#readme"
+Repository = "https://github.com/Jobenas/wyld_api_client"
+"Bug Tracker" = "https://github.com/Jobenas/wyld_api_client/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["wyld_api"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "/wyld_api",
+    "/LICENSE",
+    "/README.md",
+    "/CHANGELOG.md",
+    "/pyproject.toml",
+]
 
 [tool.hatch.version]
 path = "wyld_api/__init__.py"

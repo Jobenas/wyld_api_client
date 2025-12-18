@@ -1,18 +1,19 @@
 include LICENSE
 include README.md
 include CHANGELOG.md
-include CONTRIBUTING.md
 include pyproject.toml
 recursive-include wyld_api *.py
-recursive-include examples *.py
-recursive-include tests *.py
-exclude .gitignore
-exclude .python-version
-exclude example.py
+recursive-include wyld_api *.typed
 exclude main.py
-exclude aux_utils.py
 exclude schemas.py
 exclude wyld_api_client.py
+exclude CHECKLIST.md
+exclude DEPLOYMENT.md
+exclude PROJECT_SUMMARY.md
+exclude SECURITY_AUDIT.md
+exclude CONTRIBUTING.md
+prune examples
+prune tests
 prune .git
 prune .venv
 prune __pycache__
