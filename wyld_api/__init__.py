@@ -36,7 +36,7 @@ from wyld_api.schemas import (
     GPSTrackerPayload,
 )
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 __author__ = "Your Name"
 __all__ = [
     "WyldAPIClient",
